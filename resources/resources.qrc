@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sql/schema.sql</file>
+    </qresource>
+    <qresource prefix="/icons">
+    </qresource>
+</RCC>

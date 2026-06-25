@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+9d762c91d5229ff92cb3a3548fd00371 CMakeFiles/GaokaoAdvisor_autogen
+0277f2a9bd565f868b5b7bdfc4ace8b3 GaokaoAdvisor_autogen/3YJK5W5UP7/qrc_resources.cpp
+b1f0e6a9edd88762729126907ce6c893 GaokaoAdvisor_autogen/timestamp
